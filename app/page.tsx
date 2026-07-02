@@ -1,10 +1,10 @@
-import {CopilotSidebar} from "@copilotkit/react-core/v2";
+import {CopilotChat} from "@copilotkit/react-core/v2";
 
 export default function Home() {
     return (
         <main>
-            <h1>Your App</h1>
-            <CopilotSidebar />
+           <CopilotChat agentId="fruit_veg_agent"></CopilotChat>
         </main>
     );
 }
+
