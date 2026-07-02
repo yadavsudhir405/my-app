@@ -1,0 +1,17 @@
+allowBuilds:
+  '@scarf/scarf': true
+  sharp: true
+  unrs-resolver: true
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
+minimumReleaseAgeExclude:
+  - '@copilotkit/a2ui-renderer@1.62.1'
+  - '@copilotkit/core@1.62.1'
+  - '@copilotkit/react-core@1.62.1'
+  - '@copilotkit/react-ui@1.62.1'
+  - '@copilotkit/runtime-client-gql@1.62.1'
+  - '@copilotkit/runtime@1.62.1'
+  - '@copilotkit/shared@1.62.1'
+  - '@copilotkit/web-components@1.62.1'
+  - '@copilotkit/web-inspector@1.62.1'
