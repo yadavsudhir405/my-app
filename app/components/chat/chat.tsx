@@ -128,7 +128,7 @@ export function Chat({ agentId }: { agentId: string }) {
 
   return (
     <div className="flex h-screen w-full justify-center bg-background p-4 sm:p-6">
-      <Card className="flex h-full w-full max-w-3xl flex-col gap-0 overflow-hidden border-border py-0 shadow-2xl shadow-black/10">
+      <Card className="flex h-full w-full max-w-5xl flex-col gap-0 overflow-hidden border-border py-0 shadow-2xl shadow-black/10">
         <Header onReset={handleReset} canReset={canReset} />
 
         <CardContent className="flex min-h-0 flex-1 flex-col p-0">
